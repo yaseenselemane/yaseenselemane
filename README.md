@@ -78,11 +78,12 @@ Python, standard library only, each with tests and an interactive dashboard. Det
 | 🔐 **[windows-login-monitor](https://github.com/yaseenselemane/windows-login-monitor)** | Reads the Windows Security log and flags brute force, password spraying, new admin accounts and log clearing |
 | 🔍 **[lan-security-scanner](https://github.com/yaseenselemane/lan-security-scanner)** | Finds every device on my own network, flags risky open ports (Telnet, SMB, RDP) and alerts on new devices |
 
-### 🕵️ Investigations
+### 🕵️ Investigations & Research
 
 | Case | What I found |
 |---|---|
 | 🐀 **[malware-traffic-investigation](https://github.com/yaseenselemane/malware-traffic-investigation)** | Incident report on a real NetSupport RAT infection: named the infected host and user from Kerberos and NetBIOS, decoded the PowerShell → Python → hidden-in-an-MP4 infection chain, mapped it to MITRE ATT&CK and listed IOCs |
+| 🚢 **[transnet-ransomware-research](https://github.com/yaseenselemane/transnet-ransomware-research)** | Threat-intel report on the 2021 ransomware attack that shut South Africa's container ports: timeline, impact, the likely HelloKitty/FiveHands group, MITRE ATT&CK, detections and recommendations |
 
 ---
 
