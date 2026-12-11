@@ -68,15 +68,25 @@ STATUS      : Open to Graduate & Internship Opportunities
 
 ---
 
+## 🛡️ Security Tools
+
+Python, standard library only, each with tests and an interactive dashboard. Detections are mapped to MITRE ATT&CK.
+
+| Tool | What it does |
+|---|---|
+| 🦈 **[pcap-analyzer](https://github.com/yaseenselemane/pcap-analyzer)** | Parses Wireshark captures (pcap/pcapng) by hand and flags port scans, ping sweeps, ARP spoofing, cleartext logins and DNS tunnelling |
+| 🔐 **[windows-login-monitor](https://github.com/yaseenselemane/windows-login-monitor)** | Reads the Windows Security log and flags brute force, password spraying, new admin accounts and log clearing |
+| 🔍 **[lan-security-scanner](https://github.com/yaseenselemane/lan-security-scanner)** | Finds every device on my own network, flags risky open ports (Telnet, SMB, RDP) and alerts on new devices |
+
+---
+
 ## 📂 Projects
 
 | Project | Description | Stack |
 |---|---|---|
 | 🖧 **[tier-one-network-ops](https://github.com/yaseenselemane/tier-one-network-ops)** | Browser-based network ops sim — cable the rack, configure routers with Cisco IOS-style commands, work the ticket queue | JavaScript |
-| 🛡️ **VOID//SEC** | Offline ethical hacking study platform for Windows — TryHackMe-style, no internet needed | Electron, JS |
 | 📶 **[campuscheck-showcase](https://github.com/yaseenselemane/campuscheck-showcase)** | Bluetooth-verified attendance — proximity check so attendance can't be marked off campus *(source private)* | React Native, Supabase |
 | 📋 **[workproof-showcase](https://github.com/yaseenselemane/workproof-showcase)** | Blind-scored work-sample hiring tool — 🥈 2nd place, Credify System Thinking Challenge 2026 · [live demo](https://workproof-gray.vercel.app) *(source private)* | React, TypeScript, Supabase |
-| 💰 **CashFlow Coach** | Tracks a small business's cash position and sends a daily financial brief | TypeScript |
 | 📡 **[vantage](https://github.com/yaseenselemane/vantage)** | Home network monitor — live per-device traffic and WiFi signal from the router, real mesh map, auto-starts on login | Node.js, SQLite |
 | 🥫 **[SmartPantryManager](https://github.com/yaseenselemane/SmartPantryManager)** | Recipe suggestions from what's already in your pantry, to cut food waste | Java, Android |
 
@@ -103,6 +113,7 @@ Hands-on notes from my own network: the commands, the real output, and what I le
 
 - 🥈 **2nd place, Credify System Thinking Challenge 2026** (100+ applicants) with [WorkProof](https://github.com/yaseenselemane/workproof-showcase) · [live demo](https://workproof-gray.vercel.app)
 - ☁️ **Azure Network Engineer Associate** (AZ-700) while still a student
+- 🛡️ **Three blue-team tools with MITRE ATT&CK-mapped detections**: a hand-written packet parser that catches port scans and ARP spoofing ([pcap-analyzer](https://github.com/yaseenselemane/pcap-analyzer)), a Windows login monitor and a LAN scanner
 - 🧰 **Five Cisco labs on one office network** (VLANs → routing → DHCP/NAT → ACLs → port security), including a real fault I traced and fixed: [cisco-packet-tracer-labs](https://github.com/yaseenselemane/cisco-packet-tracer-labs)
 - 📡 **Built a live home network monitor** that reads per-device traffic and WiFi signal from a 5G router's own API: [vantage](https://github.com/yaseenselemane/vantage)
 - 🛠️ **Production experience:** IP cameras, Ubiquiti, VLANs and cabling on a live retail network (WIL placement), rebuilt and secured in [cctv-network-lab](https://github.com/yaseenselemane/cctv-network-lab)
