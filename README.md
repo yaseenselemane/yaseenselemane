@@ -132,6 +132,7 @@ Hands-on notes from my own network: the commands, the real output, and what I le
 | ✅ **[cisco-config-checker](https://github.com/yaseenselemane/cisco-config-checker)** | Python script that checks Cisco switch and router configs for weak security settings and prints the commands to fix them |
 | ⚙️ **[network-config-generator](https://github.com/yaseenselemane/network-config-generator)** | Builds Cisco router and switch configs from one JSON file, and checks the plan for mistakes first |
 | 📐 **[vlsm-planner](https://github.com/yaseenselemane/vlsm-planner)** | Splits one network into right-sized subnets for each department |
+| ☁️ **[azure-hub-spoke-network](https://github.com/yaseenselemane/azure-hub-spoke-network)** | Secure Azure hub-and-spoke network in Bicep: separate prod and dev networks, firewall rules (NSGs), private DNS and optional Bastion |
 | 📹 **[cctv-network-lab](https://github.com/yaseenselemane/cctv-network-lab)** | My WIL camera network rebuilt and secured: camera VLAN, ACLs, port security, and three faults I found |
 | 🧮 **[subnet-calculator](https://github.com/yaseenselemane/subnet-calculator)** | IPv4 subnet calculator (CLI + GUI) with tests: host range, wildcard and binary mask, /31 and /32 edge cases |
 
