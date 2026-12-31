@@ -16,7 +16,7 @@
 
 **Microsoft Certified: Azure Network Engineer Associate**
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-yaseen--selemani.pages.dev-FFB224?style=for-the-badge&logoColor=black&labelColor=0B0E14)](https://yaseen-selemani.pages.dev)
+[![Portfolio](https://img.shields.io/badge/Portfolio-yaseen--selemani.pages.dev-0B63CE?style=for-the-badge)](https://yaseen-selemani.pages.dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yaseen-selemane-b9201734a)
 [![Credly](https://img.shields.io/badge/Credly-FF6B00?style=for-the-badge&logo=credly&logoColor=white)](https://www.credly.com/users/yaseen-selemane/badges)
 [![Microsoft Learn](https://img.shields.io/badge/Microsoft_Learn-258FFA?style=for-the-badge&logo=microsoft&logoColor=white)](https://learn.microsoft.com/en-us/users/yaseenselemani-0686/)
@@ -34,7 +34,7 @@ ROLE        : Final-Year BSc IT Student (Networking & Cybersecurity)
 INSTITUTION : Richfield Graduate Institute of Technology
 LOCATION    : Soweto, Johannesburg, South Africa
 FOCUS       : Enterprise network design · VLAN segmentation · network security
-CERTIFIED   : Azure Network Engineer Associate · Cisco Network Security
+CERTIFIED   : Azure Network Engineer Associate · Cisco Network Technician · Cisco Junior Cybersecurity Analyst
 PORTFOLIO   : https://yaseen-selemani.pages.dev
 STATUS      : Open to Graduate & Internship Opportunities
 ```
@@ -46,8 +46,14 @@ STATUS      : Open to Graduate & Internship Opportunities
 | Credential | Issuer | Earned |
 |---|---|---|
 | **Microsoft Certified: Azure Network Engineer Associate** | Microsoft | Sep 2026 |
-| **Network Security** (intermediate, exam passed) | Cisco | Jul 2026 |
-| **Introduction to Cybersecurity** | Cisco | Jan 2026 |
+| **[Network Technician Career Path](https://www.credly.com/badges/dc21a316-6c0e-4513-a2bd-7ae0c6376f8e)** | Cisco | Dec 2026 |
+| **[Junior Cybersecurity Analyst Career Path](https://www.credly.com/badges/9a7622a7-6802-45a2-adf1-cda75de028d0)** | Cisco | Dec 2026 |
+| **[Cybersecurity Defense Analyst Career Path](https://www.credly.com/badges/124b811f-5d50-40d3-b14f-8346f4de53f9)** | Cisco | Dec 2026 |
+| **[Ethical Hacker](https://www.credly.com/badges/7d35c24e-fe99-4cb3-8576-d5f648121d7b)** | Cisco | Dec 2026 |
+| **[Network Security](https://www.credly.com/badges/d5960a44-5529-452c-83a6-35da9e62cb49)** (intermediate, exam passed) | Cisco | Jul 2026 |
+| **[Introduction to Cybersecurity](https://www.credly.com/badges/5af20f5e-2715-47d5-81d8-b4b50f01f7c6)** | Cisco | Jan 2026 |
+
+**Cisco course badges (Dec 2026):** Networking Basics, Networking Devices and Initial Configuration, Network Addressing and Basic Troubleshooting, Network Support and Security, Endpoint Security, Network Defense, Cyber Threat Management, Introduction to IoT.
 
 **Microsoft Learn training** — *Mitigate threats using Microsoft Defender XDR* learning path (Jun 2026), plus 8 module badges across Defender XDR, Defender for Cloud Apps, Defender for Identity, Entra Identity Protection and Zero Trust.
 
@@ -95,6 +101,11 @@ Python, standard library only, each with tests and an interactive dashboard. Det
 | 📶 **[campuscheck-showcase](https://github.com/yaseenselemane/campuscheck-showcase)** | Bluetooth-verified attendance — proximity check so attendance can't be marked off campus *(source private)* | React Native, Supabase |
 | 📋 **[workproof-showcase](https://github.com/yaseenselemane/workproof-showcase)** | Blind-scored work-sample hiring tool — 🥈 2nd place, Credify System Thinking Challenge 2026 · [live demo](https://workproof-gray.vercel.app) *(source private)* | React, TypeScript, Supabase |
 | 📡 **[vantage](https://github.com/yaseenselemane/vantage)** | Home network monitor — live per-device traffic and WiFi signal from the router, real mesh map, auto-starts on login | Node.js, SQLite |
+| 🗺️ **[wifi-survey-app](https://github.com/yaseenselemane/wifi-survey-app)** | Android app that maps Wi-Fi coverage: tap where you stand on a floor plan and it draws a dead-zone heatmap and flags channel overlap | Kotlin, React Native |
+| 🔧 **[auto-workshop-site](https://github.com/yaseenselemane/auto-workshop-site)** | Concept website for a made-up car workshop: booking with live estimates, symptom self-check, repair tracking and a staff job board | Next.js, TypeScript |
+| 🏅 **[kit-shop-site](https://github.com/yaseenselemane/kit-shop-site)** | Concept website for a made-up sports kit shop, with a quotation PDF and demo admin · [live](https://yaseenselemane.github.io/kit-shop-site/) | HTML, CSS, JavaScript |
+| 📷 **[photo-workshop-site](https://github.com/yaseenselemane/photo-workshop-site)** | Concept website for a made-up photography workshop business · [live](https://yaseenselemane.github.io/photo-workshop-site/) | HTML, CSS, JavaScript |
+| 💼 **[career-assisting-system](https://github.com/yaseenselemane/career-assisting-system)** | Job-matching front end by a 10-person hackathon team, Aug 2025. My part: interactive components and animations | HTML, CSS, JavaScript |
 | 🥫 **[SmartPantryManager](https://github.com/yaseenselemane/SmartPantryManager)** | Recipe suggestions from what's already in your pantry, to cut food waste | Java, Android |
 
 ---
